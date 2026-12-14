@@ -1,5 +1,5 @@
 FROM docker:28-cli AS docker-cli
-FROM python:3.11-slim
+FROM python:3.13-slim
 
 ENV PYTHONDONTWRITEBYTECODE=1 \
     PYTHONUNBUFFERED=1 \
